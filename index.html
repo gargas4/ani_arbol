@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulador de Futuro No Autorizado</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <canvas id="universeCanvas" aria-hidden="true"></canvas>
+
+  <main class="page">
+    <section class="hero">
+      <div class="badge">
+        Investigación 100% inventada pero sospechosamente probable
+      </div>
+
+      <h1>Simulador de Futuro No Autorizado</h1>
+
+      <p class="subtitle">
+        Un experimento científico del multiverso para descubrir qué pasaría
+        si dos personas demasiado bonitas fueran juntadas por una fuerza llamada
+        “a ver qué pasa”.
+      </p>
+    </section>
+
+    <section class="characters">
+      <article class="card">
+        <img src="assets/chico.png" alt="Foto del chico" />
+
+        <div class="card-info">
+          <h3>Brandon</h3>
+          <p>
+            Brandon trae rizos peligrosos, mirada de concentración falsa y
+            altas probabilidades de decir “yo invito”.
+          </p>
+        </div>
+      </article>
+
+      <div class="connector"></div>
+
+      <article class="card">
+        <img src="assets/chica.png" alt="Foto de la chica" />
+
+        <div class="card-info">
+          <h3>Ani</h3>
+          <p>
+            Ani tiene belleza nivel alerta nacional, sonrisa peligrosa y cero
+            culpa por dejar a Brandon pensando bonito.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <p class="scan-text" id="scanText">
+        Esperando autorización para iniciar el análisis...
+      </p>
+
+      <div class="progress">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <button class="btn" id="startBtn">
+        Iniciar simulación
+      </button>
+    </section>
+
+    <section class="section photo-reveal" id="coupleSection">
+      <h2>Resultado de la primera línea temporal</h2>
+
+      <p>
+        Ok... esto ya se salió un poquito de control. Se ven demasiado bien
+        juntos.
+      </p>
+
+      <img
+        class="big-photo"
+        src="assets/juntos.png"
+        alt="Foto de pareja"
+      />
+    </section>
+
+    <section class="section tree-section" id="treeSection">
+      <h2 class="tree-title">Árbol genealógico del delulu</h2>
+
+      <p class="tree-subtitle">
+        Diagrama oficial de consecuencias después de una cita en boliche.
+      </p>
+
+      <div class="tree">
+        <div class="tree-row">
+          <div class="node">
+            <img src="assets/chico.png" alt="Chico" />
+            <strong>Brandon</strong>
+            <span>El que inició la simulación como si nada.</span>
+          </div>
+
+          <div class="node">
+            <img src="assets/chica.png" alt="Chica" />
+            <strong>Ani</strong>
+            <span>La que probablemente no esperaba esta página.</span>
+          </div>
+        </div>
+
+        <div class="family-line" id="familyLine"></div>
+
+        <div class="tree-row children" id="childrenNodes">
+          <div class="node child-node">
+            <div class="emoji-avatar">👦🏻</div>
+            <strong>Mini Brandon</strong>
+            <span>Heredó los rizos, la cara de “yo no fui” y las ganas de hacerse el interesante.</span>
+          </div>
+
+          <div class="node child-node">
+            <div class="emoji-avatar">👧🏻</div>
+            <strong>Mini Ani</strong>
+            <span>Heredó la mirada bonita, la ternura y el poder de salirse con la suya.</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="final-message" id="finalMessage">
+        Conclusión científica: no sé si el futuro existe, pero el edit quedó bonito.
+      </p>
+
+      <button class="btn" id="marryBtn">
+        Ver siguiente consecuencia
+      </button>
+
+      <button class="btn secondary" id="resetBtn">
+        Reiniciar multiverso
+      </button>
+    </section>
+
+    <section class="section photo-reveal" id="familySection">
+      <h2>Resultado final del multiverso</h2>
+
+      <p>
+        Dos mini versiones desbloqueadas. Nivel de ternura: peligroso.
+      </p>
+
+      <img
+        class="big-photo"
+        src="assets/familia.png"
+        alt="Foto familiar"
+      />
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <h2 id="modalTitle">Pregunta importante</h2>
+
+      <p id="modalText">
+        Texto del modal
+      </p>
+
+      <button class="btn" id="modalYes">
+        Sí, muéstrame
+      </button>
+
+      <button class="btn secondary dodge" id="modalNo">
+        No
+      </button>
+    </div>
+  </div>
+
+  <audio id="bgMusic" src="assets/inolvidable.mp3" loop preload="auto"></audio>
+
+  <button class="music-btn" id="musicBtn" type="button" hidden>
+    Poner mood romántico
+  </button>
+
+  <script src="js/universe.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
